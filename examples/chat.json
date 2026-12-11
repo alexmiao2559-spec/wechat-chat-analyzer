@@ -1,0 +1,9 @@
+{
+  "messages": [
+    {"sender": "示例甲", "timestamp": 1767355200, "type": "text", "content": "周六要一起去看书展吗？"},
+    {"sender": "示例乙", "timestamp": 1767355260, "type": "text", "content": "可以。我们在北门见。"},
+    {"sender": "示例甲", "timestamp": 1767355320, "type": "voice", "transcript": "好，我十点到北门。"},
+    {"sender": "示例乙", "timestamp": 1767441600, "type": "text", "content": "我到了，今天展厅人不多。"},
+    {"sender": "示例甲", "timestamp": 1767441720, "type": "text", "content": "看见你了。"}
+  ]
+}
