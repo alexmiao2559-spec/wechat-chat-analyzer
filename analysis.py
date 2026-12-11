@@ -84,7 +84,16 @@ def write_csv(path, rows):
     with path.open("w", encoding="utf-8-sig", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=fields, extrasaction="ignore")
         writer.writeheader()
-        writer.writerows(rows)
+        for row in rows:
+            writer.writerow({key: spreadsheet_text(value) for key, value in row.items()})
+
+
+def spreadsheet_text(value):
+    if isinstance(value, str) and (
+        value.startswith(("\t", "\n", "\r")) or value.lstrip().startswith(("=", "+", "-", "@"))
+    ):
+        return "'" + value
+    return value
 
 def to_int(value, default=0):
     try:
